@@ -1,0 +1,64 @@
+.reveal {
+  opacity: 0;
+  will-change: transform;
+  transition:
+    opacity 0.6s var(--ease-default),
+    transform 0.6s var(--ease-default);
+}
+
+.reveal.visible {
+  opacity: 1;
+}
+
+/* Fade up */
+.fadeUp {
+  transform: translateY(40px);
+}
+
+.fadeUp.visible {
+  transform: translateY(0);
+}
+
+/* Fade from left */
+.fadeLeft {
+  transform: translateX(-40px);
+}
+
+.fadeLeft.visible {
+  transform: translateX(0);
+}
+
+/* Fade from right */
+.fadeRight {
+  transform: translateX(40px);
+}
+
+.fadeRight.visible {
+  transform: translateX(0);
+}
+
+/* Scale */
+.scale {
+  transform: scale(0.9);
+}
+
+.scale.visible {
+  transform: scale(1);
+}
+
+/* Blur */
+.blur {
+  filter: blur(8px);
+}
+
+.blur.visible {
+  filter: blur(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none !important;
+    filter: none !important;
+  }
+}
